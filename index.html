@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#6b2737" />
+  <title>Shailesh weds Dhanashri · 12 December 2026</title>
+  <meta name="description" content="With the blessings of Shree Ganesha, Shailesh and Dhanashri joyfully invite you to their wedding on Saturday, 12 December 2026 at Shri Mallikarjun Temple Karyalay, Adi, Nipani." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shailesh weds Dhanashri" />
+  <meta property="og:description" content="Saturday, 12 December 2026 · Muhurtham 12:21 PM · Shri Mallikarjun Temple Karyalay, Adi, Nipani" />
+  <meta property="og:image" content="https://shubhamtechie-dev.github.io/Wedding_website/og-image.jpg" />
+  <meta property="og:url" content="https://shubhamtechie-dev.github.io/Wedding_website/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Opening doors -->
+  <div id="doors" class="doors" aria-label="Invitation cover">
+    <div class="door left" aria-hidden="true"><svg viewBox="0 0 100 200" preserveAspectRatio="none"><use href="#doorArt" /></svg></div>
+    <div class="door right" aria-hidden="true"><svg viewBox="0 0 100 200" preserveAspectRatio="none"><use href="#doorArt" /></svg></div>
+    <div class="door-center">
+      <p class="door-mantra">॥ श्री गणेशाय नमः ॥</p>
+      <button id="seal" class="seal" aria-label="Open the invitation">
+        <span class="seal-mono">S<em>&amp;</em>D</span>
+        <span class="seal-tap">Tap to open</span>
+      </button>
+      <p class="door-guest" id="doorGuest">You are invited</p>
+    </div>
+  </div>
+
+  <button id="music" class="music" aria-label="Play music" aria-pressed="false">
+    <svg viewBox="0 0 24 24" class="i-play"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+
+  <main>
+    <!-- Hero invitation card -->
+    <header class="hero" id="top">
+      <article class="card">
+        <svg class="toran" viewBox="0 0 460 60" preserveAspectRatio="none" aria-hidden="true"><use href="#toranArt" /></svg>
+        <svg class="bell b1" viewBox="0 0 26 100" aria-hidden="true"><use href="#bellArt" /></svg>
+        <svg class="bell b2" viewBox="0 0 26 100" aria-hidden="true"><use href="#bellArt" /></svg>
+
+        <div class="card-in">
+          <img class="ganesha" src="./ganesha.png" alt="Lord Ganesha" width="215" height="275" />
+          <p class="mantra-dev">॥ श्री गणेशाय नमः ॥</p>
+          <p class="eyebrow">Shree Ganeshaya Namaha</p>
+
+          <h1 class="title-script">Wedding Invitation</h1>
+          <p class="eyebrow soft">Joyfully inviting you to celebrate</p>
+          <div class="divider" aria-hidden="true"><span></span><b></b><span></span></div>
+
+          <p class="name">Shailesh</p>
+          <p class="weds">weds</p>
+          <p class="name">Dhanashri</p>
+
+          <div class="date-row">
+            <span>Saturday</span>
+            <strong>12</strong>
+            <span>December</span>
+          </div>
+          <p class="year">2026</p>
+          <p class="muhurt-mini">Muhurtham · 12:21 PM</p>
+          <p class="guest" id="guest"></p>
+        </div>
+
+        <svg class="scene" viewBox="0 0 460 250" aria-hidden="true"><use href="#sceneArt" /></svg>
+      </article>
+      <a class="scroll-cue" href="#countdown" aria-label="Scroll to details"><span></span></a>
+    </header>
+
+    <!-- Countdown -->
+    <section class="band" id="countdown">
+      <p class="eyebrow">The auspicious moment</p>
+      <h2 class="h2" id="cdTitle">Counting down to the Muhurtham</h2>
+      <div class="cd" id="cd" aria-live="polite"></div>
+      <p class="cd-note" id="cdNote">Saturday, 12 December 2026 · 12:21 PM</p>
+      <div class="actions">
+        <a class="btn" id="calMain" target="_blank" rel="noopener">Add to calendar</a>
+        <a class="btn ghost" href="https://maps.app.goo.gl/VeT883jgqnajNbaD7" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </section>
+
+    <!-- Message -->
+    <section class="band message">
+      <div class="divider" aria-hidden="true"><span></span><b></b><span></span></div>
+      <p class="lead">Together, we invite you to celebrate our wedding.</p>
+      <p class="script-line">Join us as we begin our journey together.</p>
+      <p class="soft-line">Your presence will make our celebration truly special.</p>
+      <div class="divider" aria-hidden="true"><span></span><b></b><span></span></div>
+    </section>
+
+    <!-- Events -->
+    <section class="band events" id="events">
+      <p class="eyebrow">The wedding celebrations</p>
+      <h2 class="h2">Please join us for the festivities</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- Venue -->
+    <section class="band venue-band" id="venue">
+      <div class="venue">
+        <div class="venue-art" aria-hidden="true"><svg viewBox="0 0 320 220"><use href="#templeArt" /></svg></div>
+        <div class="venue-info">
+          <p class="eyebrow">Wedding venue</p>
+          <h2 class="h2 left">Shri Mallikarjun Temple Karyalay</h2>
+          <p class="addr">On the Hill, Adi, Tal. Nipani, Dist. Belagavi</p>
+          <div class="venue-facts">
+            <div><span>Muhurtham</span><b>12:21 PM</b></div>
+            <div><span>Lunch</span><b>11:00 AM onwards</b></div>
+          </div>
+          <div class="actions start">
+            <a class="btn" href="https://maps.app.goo.gl/VeT883jgqnajNbaD7" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+        </div>
+        <figure class="qr">
+          <img src="./location-qr.png" alt="QR code for the venue location on Google Maps" width="536" height="524" />
+          <figcaption>Scan for location</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="divider" aria-hidden="true"><span></span><b></b><span></span></div>
+      <p class="eyebrow">We look forward to celebrating with you</p>
+      <p class="foot-names">Shailesh <em>&amp;</em> Dhanashri</p>
+      <p class="foot-date">12 · 12 · 2026</p>
+      <div class="actions">
+        <a class="btn" id="share" target="_blank" rel="noopener">Share on WhatsApp</a>
+        <button class="btn ghost" id="copy" type="button">Copy invite link</button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Shared artwork -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="doorArt">
+        <path d="M14 192V62Q14 22 50 12Q86 22 86 62V192Z" fill="none" stroke="#d9ad55" stroke-width=".9" vector-effect="non-scaling-stroke"/>
+        <path d="M22 192V66Q22 32 50 22Q78 32 78 66V192" fill="none" stroke="#d9ad5577" stroke-width=".6" vector-effect="non-scaling-stroke"/>
+        <path d="M30 120h40M30 150h40M30 90h40" stroke="#d9ad5544" vector-effect="non-scaling-stroke"/>
+        <g fill="#d9ad55"><circle cx="50" cy="56" r="1.6"/><circle cx="34" cy="105" r="1.4"/><circle cx="66" cy="105" r="1.4"/><circle cx="34" cy="135" r="1.4"/><circle cx="66" cy="135" r="1.4"/><circle cx="34" cy="165" r="1.4"/><circle cx="66" cy="165" r="1.4"/></g>
+      </g>
+      <g id="bellArt">
+        <path d="M13 0v60" stroke="#b8893a" stroke-width="1.4"/>
+        <circle cx="13" cy="16" r="3" fill="#c0392b"/><circle cx="13" cy="30" r="2.6" fill="#f2b632"/><circle cx="13" cy="43" r="3" fill="#c0392b"/>
+        <path d="M3 86q0-22 10-24q10 2 10 24z" fill="#d9a441" stroke="#8a6420"/><path d="M6 80q7 3 14 0" stroke="#fff3" fill="none"/>
+        <circle cx="13" cy="90" r="3.4" fill="#8a6420"/>
+      </g>
+      <g id="leaf"><path d="M0 0q7 12 0 26q-7-14 0-26z" fill="#3f7d4a"/><path d="M0 2v22" stroke="#2c5c35" stroke-width=".6"/></g>
+      <g id="toranArt">
+        <path d="M0 4h460" stroke="#b8893a" stroke-width="2"/>
+        <path d="M0 4q115 26 230 0q115 26 230 0" stroke="#e98a1f" stroke-width="7" fill="none" stroke-dasharray="1 6.5" stroke-linecap="round"/>
+        <g><use href="#leaf" x="20" y="4"/><use href="#leaf" x="58" y="6"/><use href="#leaf" x="96" y="8"/><use href="#leaf" x="134" y="8"/><use href="#leaf" x="172" y="6"/><use href="#leaf" x="210" y="4"/><use href="#leaf" x="250" y="4"/><use href="#leaf" x="288" y="6"/><use href="#leaf" x="326" y="8"/><use href="#leaf" x="364" y="8"/><use href="#leaf" x="402" y="6"/><use href="#leaf" x="440" y="4"/></g>
+        <g fill="#f2a516"><circle cx="39" cy="10" r="4"/><circle cx="115" cy="15" r="4"/><circle cx="191" cy="11" r="4"/><circle cx="269" cy="11" r="4"/><circle cx="345" cy="15" r="4"/><circle cx="421" cy="10" r="4"/></g>
+      </g>
+      <g id="sceneArt">
+        <defs>
+          <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8ef" stop-opacity="0"/><stop offset=".55" stop-color="#fbe3cf"/><stop offset="1" stop-color="#f4cdb3"/></linearGradient>
+          <linearGradient id="hillG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cbf8a"/><stop offset="1" stop-color="#6f9c63"/></linearGradient>
+        </defs>
+        <rect width="460" height="250" fill="url(#skyG)"/>
+        <circle cx="360" cy="78" r="26" fill="#f7c873" opacity=".55"/>
+        <path d="M0 150q90-70 190-40q60-40 120-10q90-30 150 20V250H0z" fill="url(#hillG)" opacity=".75"/>
+        <!-- temple on the hill -->
+        <g transform="translate(238 52)">
+          <path d="M18 60L30 6L42 60z" fill="#f3e3c6" stroke="#c49a5e"/><path d="M24 34h12M22 46h16" stroke="#c49a5e"/>
+          <path d="M30 6v-10" stroke="#c49a5e"/><path d="M30-4l10 4l-10 3z" fill="#e2572b"/>
+          <rect x="6" y="58" width="48" height="22" fill="#f6ead3" stroke="#c49a5e"/><path d="M24 80v-12q6-8 12 0v12" fill="#b5463e" opacity=".75"/>
+          <path d="M0 58h60" stroke="#c49a5e" stroke-width="2"/>
+        </g>
+        <path d="M262 132q-10 40-40 70" stroke="#e7d2b0" stroke-width="5" fill="none" stroke-dasharray="3 4"/>
+        <!-- trees -->
+        <g fill="#4f8a55"><circle cx="70" cy="150" r="22"/><circle cx="92" cy="140" r="18"/><circle cx="400" cy="150" r="22"/><circle cx="420" cy="160" r="18"/></g>
+        <g stroke="#7a5a3a" stroke-width="4"><path d="M80 160v40M410 165v40"/></g>
+        <!-- ground & mandap rug -->
+        <path d="M0 212q230-18 460 0V250H0z" fill="#e8c9a6"/>
+        <path d="M150 214h160l16 30H134z" fill="#8f2b3a"/><path d="M146 222h168M140 234h180" stroke="#f2b632" stroke-dasharray="3 4"/>
+        <!-- couple -->
+        <g transform="translate(0 -4)">
+          <!-- bride: green paithani with maroon border -->
+          <path d="M206 92q-13 2-13 18q0 12 3 18h22q3-16-1-26q-2-10-11-10z" fill="#1f1414"/>
+          <circle cx="206" cy="104" r="10" fill="#e5b08b"/>
+          <g stroke="#f7f0e0" stroke-width=".9"><path d="M198 98v8M201 96v9M204 95v9M208 95v9M211 96v9M214 98v8"/></g>
+          <path d="M195 120q11-5 22 0l3 32h-28z" fill="#a3203a"/>
+          <path d="M191 150q15 6 30 0l20 70q-36 8-70 0z" fill="#2e7d4f"/>
+          <path d="M171 214q35 8 70 0l2 8q-37 8-74 0z" fill="#a3203a"/><path d="M172 212q35 8 68 0" stroke="#f2b632" stroke-width="1.5" fill="none"/>
+          <path d="M217 122q14 30 6 92" stroke="#a3203a" stroke-width="7" fill="none"/>
+          <path d="M218 123q13 30 5 90" stroke="#f2b632" stroke-width="1.2" fill="none"/>
+          <!-- garland bride -->
+          <path d="M197 122q9 22 18 0" stroke="#f2a516" stroke-width="3" fill="none" stroke-dasharray="1 3" stroke-linecap="round"/>
+          <!-- groom: cream sherwani, saffron feta -->
+          <circle cx="250" cy="96" r="11" fill="#e5b08b"/>
+          <path d="M238 92q0-16 12-16q13 0 13 14q-12-5-25 2z" fill="#e2731f"/><path d="M262 88q10 2 10 26q-4-12-9-18z" fill="#e2731f"/><path d="M240 84q10-6 22 0" stroke="#f2b632" stroke-width="1.5" fill="none"/>
+          <g stroke="#f7f0e0" stroke-width=".9"><path d="M243 88v8M246 87v9M250 86v10M254 87v9M257 88v8"/></g>
+          <path d="M236 110h28l7 82h-42z" fill="#f4e6c8"/><path d="M250 110v82" stroke="#c49a5e" stroke-dasharray="2 5"/>
+          <path d="M238 112q-9 18-6 38" stroke="#f4e6c8" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M240 112q10 26 20 0" stroke="#f2a516" stroke-width="3" fill="none" stroke-dasharray="1 3" stroke-linecap="round"/>
+          <path d="M262 112q12 30 4 74" stroke="#a3203a" stroke-width="4" fill="none" opacity=".8"/>
+          <rect x="237" y="190" width="11" height="28" fill="#fffaf0"/><rect x="253" y="190" width="11" height="28" fill="#fffaf0"/>
+          <path d="M234 217h16v5h-16zM251 217h16v5h-16z" fill="#7a3b20"/>
+          <path d="M232 150q-8 6-12 2" stroke="#e5b08b" stroke-width="5" stroke-linecap="round" fill="none"/>
+        </g>
+        <!-- diyas -->
+        <g><path d="M120 236q8-10 16 0z" fill="#c77a2e"/><path d="M128 226q-3 6 0 9q3-3 0-9z" fill="#ffb12e"/><path d="M324 236q8-10 16 0z" fill="#c77a2e"/><path d="M332 226q-3 6 0 9q3-3 0-9z" fill="#ffb12e"/></g>
+      </g>
+      <g id="templeArt">
+        <rect width="320" height="220" rx="18" fill="#fbe9d6"/>
+        <circle cx="250" cy="56" r="22" fill="#f7c873" opacity=".6"/>
+        <path d="M0 150q80-60 160-30q80-40 160 10V220H0z" fill="#8fb57d"/>
+        <g transform="translate(126 26)">
+          <path d="M22 76L34 6L46 76z" fill="#f6e8cd" stroke="#b98a4c"/><path d="M27 40h14M25 56h18" stroke="#b98a4c"/>
+          <path d="M34 6v-10" stroke="#b98a4c"/><path d="M34-4l12 5l-12 4z" fill="#e2572b"/>
+          <rect x="2" y="74" width="64" height="30" fill="#fff6e6" stroke="#b98a4c"/><path d="M26 104v-16q8-10 16 0v16" fill="#a3203a"/>
+          <path d="M-4 74h76" stroke="#b98a4c" stroke-width="2.5"/>
+        </g>
+        <path d="M160 130v80" stroke="#efdcc0" stroke-width="14" stroke-dasharray="4 5"/>
+        <g fill="#4f8a55"><circle cx="50" cy="140" r="20"/><circle cx="270" cy="138" r="22"/><circle cx="290" cy="150" r="16"/></g>
+        <g transform="translate(220 150)"><path d="M0 0q-14-20 0-34q14 14 0 34z" fill="#a3203a"/><circle cy="-22" r="5" fill="#fff"/></g>
+      </g>
+    </defs>
+  </svg>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
