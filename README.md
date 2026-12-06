@@ -2,10 +2,10 @@
 
 Wedding invitation website — Saturday, 12 December 2026, Shri Mallikarjun Temple Karyalay, Adi, Nipani.
 
-**Live:** https://shubhamtechie-dev.github.io/Wedding_website/
+**Live:** https://shailesh-weds-dhanashri.vercel.app/
 
 Personal invite link for a guest: add `?to=Name`, e.g.
-`https://shubhamtechie-dev.github.io/Wedding_website/?to=Rahul+Sharma`
+`https://shailesh-weds-dhanashri.vercel.app/?to=Rahul+Sharma`
 
 ## Run locally
 
@@ -17,7 +17,7 @@ npm run build    # production build in dist/
 
 ## Deploy
 
-Every push to `main` builds with Vite and deploys to GitHub Pages through `.github/workflows/deploy.yml`.
-One-time setup: repo **Settings → Pages → Source: GitHub Actions**.
+Hosted on Vercel, connected to this repo. Every push to `main` redeploys automatically.
+Vercel detects Vite on its own: build command `npm run build`, output folder `dist`.
 
 Event details live at the top of `src/main.js`.
